@@ -1,0 +1,7 @@
+| Key                       | Value                                                               |
+| ------------------------- | ------------------------------------------------------------------- |
+| `--JOB_NAME`              | `ho-poc-llanes`                                                     |
+| `--CONFIG_S3_PATH`        | `s3://amsterdam-artifacts-poc/glue/configs/json_to_csv_config.json` |
+| `--TempDir`               | `s3://amsterdam-logs-poc/glue/temp/`                                |
+| `--enable-spark-ui`       | `true`                                                              |
+| `--spark-event-logs-path` | `s3://amsterdam-logs-poc/glue/logs/`                                |
